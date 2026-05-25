@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mimeng"
+  short_description: "用咪蒙式情绪结构、强冲突标题和短句金句写作或诊断中文新媒体观点文"
+  default_prompt: "Use $Mimeng to write or revise a Chinese WeChat-style opinion essay with strong reader emotion, conflict-driven framing, concrete scenes, short oral rhythm, and a screenshot-friendly punchline."
